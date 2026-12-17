@@ -55,7 +55,13 @@
   <div class="form-box">
     <h1>Contacto</h1>
 
+    
     <form action="/enviar" method="post">
+    <div class="campo">
+        <label for="nombre">DNI</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Ej. Ana Pérez">
+      </div>
+
       <div class="campo">
         <label for="nombre">Nombre completo</label>
         <input type="text" id="nombre" name="nombre" required placeholder="Ej. Ana Pérez">
