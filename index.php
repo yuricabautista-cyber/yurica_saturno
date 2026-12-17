@@ -6,7 +6,7 @@
 <title>Landing Page</title>
 <style>
   .hero .subtitulo{
-    background-color: #ffc107;
+    background-color: #07ff2c;
     color: red;
   }
 
