@@ -27,13 +27,13 @@ html<!DOCTYPE html>
 <div class="menu">
   <h1>MI PÁGINA WEB</h1>
   <div class="botones">
-    <button onclick="alert('Inicio')">Inicio</button>
-    <button onclick="alert('Nosotros')">Nosotros</button>
-    <button onclick="alert('Formulario')">Formulario</button>
-    <button onclick="alert('Perfil')">Perfil</button>
-    <button onclick="alert('Contactos')">Contactos</button>
-    <button onclick="alert('Contactos')">Contactos</button>
-<button onclick="alert('Yurica Saturno')">Yurica Saturno</button>
+    <button onclick="alert('Inicio')">santiago</button>
+    <button onclick="alert('Nosotros')">katy</button>
+    <button onclick="alert('Formulario')">milena</button>
+    <button onclick="alert('Perfil')">yeni</button>
+    <button onclick="alert('Contactos')">vevy</button>
+    <button onclick="alert('Contactos')">aracely</button>
+<button onclick="alert('Yurica Saturno')">vevy</button>
 </div>
   </div>
 </div>
