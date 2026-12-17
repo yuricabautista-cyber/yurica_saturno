@@ -32,13 +32,16 @@ html<!DOCTYPE html>
     <button onclick="alert('Formulario')">Formulario</button>
     <button onclick="alert('Perfil')">Perfil</button>
     <button onclick="alert('Contactos')">Contactos</button>
+    <button onclick="alert('Contactos')">Contactos</button>
+<button onclick="alert('Yurica Saturno')">Yurica Saturno</button>
+</div>
   </div>
 </div>
 
 <div class="hero">
   <h2>¡Bienvenidos a nuestra Landing Page!</h2>
   <p>Esta es nuestra página grupal. Elige una opción del menú de arriba.</p>
-  <img src="fondo.jpg" alt="Fondo">
+  <img src="https://picsum.photos/1200/500" alt="Fondo">
 </div>
 
 </body>
