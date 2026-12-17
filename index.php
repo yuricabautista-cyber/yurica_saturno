@@ -5,6 +5,11 @@
 <meta charset="UTF-8">
 <title>Landing Page</title>
 <style>
+  .hero .subtitulo{
+    background-color: #ffc107;
+    color: red;
+  }
+
   *{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
   body{background:#eef2f7;text-align:center;}
 
@@ -37,7 +42,7 @@
 
 <div class="hero">
   <h2>¡Bienvenidos a nuestra Landing Page!</h2>
-  <p>Esta es nuestra página grupal. Elige una opción del menú de arriba.</p>
+  <p class="subtitulo">Esta es nuestra página grupal. Elige una opción del menú de arriba.</p>
   <img src="https://picsum.photos/1200/500" alt="Fondo">
   <img src="https://picsum.photos/1200/500" alt="Fondo">
 
