@@ -39,6 +39,8 @@
   <h2>¡Bienvenidos a nuestra Landing Page!</h2>
   <p>Esta es nuestra página grupal. Elige una opción del menú de arriba.</p>
   <img src="https://picsum.photos/1200/500" alt="Fondo">
+  <img src="https://picsum.photos/1200/500" alt="Fondo">
+
 </div>
 
 </body>
