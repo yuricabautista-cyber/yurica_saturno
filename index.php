@@ -28,12 +28,9 @@ html<!DOCTYPE html>
   <h1>MI PÁGINA WEB</h1>
   <div class="botones">
     <button onclick="alert('Inicio')">santiago</button>
-    <button onclick="alert('Nosotros')">katy</button>
     <button onclick="alert('Formulario')">milena</button>
     <button onclick="alert('Perfil')">yeni</button>
-    <button onclick="alert('Contactos')">vevy</button>
     <button onclick="alert('Contactos')">aracely</button>
-<button onclick="alert('Yurica Saturno')">vevy</button>
 </div>
   </div>
 </div>
