@@ -20,6 +20,9 @@
   .botones button{background:white;color:#12365d;border:none;padding:14px 30px;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer;}
   .botones button:hover{background:#ffc107;}
 
+.botones .boton2{background:white;color:#12365d;border:none;padding:14px 30px;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer;}
+.botones .boton2:hover{background:#ffc107;}
+
   /* CONTENIDO LANDING */
   .hero{padding:80px 20px;}
   .hero h2{color:#12365d;font-size:40px;margin-bottom:20px;}
@@ -36,6 +39,7 @@
     <button onclick="alert('Formulario')">milena</button>
     <button onclick="alert('Perfil')">yeni</button>
     <button onclick="alert('Contactos')">aracely</button>
+    <a class="boton2" href="formulario.php">Formulario</a>
 </div>
   </div>
 </div>
